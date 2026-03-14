@@ -205,8 +205,8 @@ If you're new to this codebase, read in this order:
       known-correct netlists (oscillators especially generate invalid netlists)
 - [ ] **`comparer.py` integration** — `CircuitComparator` is built but not used by
       `RewardEvaluator`; full similarity-based reward (tier 3+) is incomplete
-- [ ] **Oscillator/clipper/clamper success** — model struggles with these circuit types
-      (see Eval Results below); system prompt tuning or a larger model would help
+- [ ] **Filter accuracy on harder prompts** — filter dropped to 77% on 150-prompt suite
+      (band-pass and high-gain active filters fail); add active filter examples to SYSTEMPROMPT
 
 ---
 
@@ -214,26 +214,35 @@ If you're new to this codebase, read in this order:
 
 **Model:** `qwen2.5-coder:3b` via Ollama (local, 4GB VRAM laptop)
 **Date:** 2026-03-14
-**Config:** 50 prompts, 3 iterations max, success threshold ≥ 0.80
+**Config:** 150 prompts (30 per type), 3 iterations max, success threshold ≥ 0.80
 
-| Circuit Type | v1 (baseline) | v3 (after fixes) | Notes |
-|---|---|---|---|
-| Filter | 90% | **100%** | RC filter topology works well |
-| Amplifier | 20% | **90%** | Fixed: flat-at-20dB is correct for ideal op-amp |
-| Oscillator | 0% | **90%** | Fixed: .ic on C nodes kick-starts VCVS oscillators |
-| Clipper | 0% | **100%** | Fixed: auto-inject .model DGENERIC D |
-| Clamper | 10% | **10%** | Still failing: model generates wrong topology |
-| **Overall** | **24%** (0.49) | **74%** (0.70) | 50 prompts, threshold ≥ 0.80 |
+| Circuit Type | v1 (baseline) | v3 (50-prompt) | v4 (150-prompt) | Notes |
+|---|---|---|---|---|
+| Filter | 90% | **100%** | **77%** | Slight drop on harder generated prompts |
+| Amplifier | 20% | **90%** | **90%** | Stable |
+| Oscillator | 0% | **90%** | **83%** | Stable |
+| Clipper | 0% | **100%** | **100%** | Perfect |
+| Clamper | 10% | **10%** | **100%** | Fixed: two root-cause bugs |
+| **Overall** | **24%** (0.49) | **74%** (0.70) | **90%** (0.75) | 150 prompts, threshold ≥ 0.80 |
 
-**What improved it:**
+**What improved v4 (clamper fix):**
+1. `circuit_utils.py`: `'amp' in 'clamper'` substring match caused clampers to get AC
+   analysis instead of transient — fixed by reordering normalization to check 'clamper' first
+2. `SYSTEMPROMPT.md`: floating `vout` node in both clamper examples (`RL vmid vout 10k`
+   → `RL vout 0 100k`); renamed `vmid` → `vout` throughout
+3. `agent/actor.py`: added explicit C1/D1/RL topology hint in clamper prompt
+4. `agent/reflector.py`: added specific node and diode orientation hints for clampers
+
+**What improved v3 (earlier fixes):**
 1. Few-shot examples in `SYSTEMPROMPT.md` for all 5 circuit types
 2. Auto-inject `.model DGENERIC D` for diode circuits (clippers/clampers)
 3. Oscillator IC injection (`.ic V(node)=0.1`) on capacitor nodes to kick-start VCVS
 4. Fixed evaluator: flat-at-nonzero (ideal amplifier) now correctly counts as success
 5. Topology hints in actor prompts (VCVS op-amp, no Vin for oscillators, diode model)
 
-**Remaining gap:** Clamper (10%) — model generates incorrect diode-capacitor topology.
-Next steps: add more specific clamper examples or try a 7B model.
+**Remaining gap:** Filter (77%) drops on the 150-prompt suite's harder generated prompts
+(band-pass, high-gain active). Next steps: add active filter examples to SYSTEMPROMPT
+or investigate the specific failing cases.
 
 ---
 
