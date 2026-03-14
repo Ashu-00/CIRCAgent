@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "filter_001",
+    "prompt": "I need a high-pass filter with fc = 8e+02 Hz with 40 dB gain.",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "high",
+      "cutoff_freq": 801.0,
+      "passband_gain_db": 40.0,
+      "bandwidth": null
+    }
+  },
+  {
+    "id": "filter_002",
+    "prompt": "Design parameters: band-pass filter with a center frequency of 26 kHz and bandwidth of 8.2 kHz and passband gain of 40 dB. Generate netlist.",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "band",
+      "cutoff_freq": 26000.0,
+      "passband_gain_db": 40.0,
+      "bandwidth": 8201.74295406265
+    }
+  },
+  {
+    "id": "filter_003",
+    "prompt": "Design a high-pass filter with fc = 1.3e+02 kHz, gain = 6 dB.",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "high",
+      "cutoff_freq": 130000.0,
+      "passband_gain_db": 6.0,
+      "bandwidth": null
+    }
+  },
+  {
+    "id": "filter_004",
+    "prompt": "Specifications for high-pass filter: fc = 1 kHz, gain = 10 dB. Please provide the netlist.",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "high",
+      "cutoff_freq": 1000.0,
+      "passband_gain_db": 10.0,
+      "bandwidth": null
+    }
+  },
+  {
+    "id": "filter_005",
+    "prompt": "I need to design a band-pass filter circuit for a measurement circuit. The requirements are a center frequency of 3.2e+02 kHz and bandwidth of 1.1e+02 kHz.",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "band",
+      "cutoff_freq": 320000.0,
+      "passband_gain_db": 0.0,
+      "bandwidth": 109505.16840238613
+    }
+  },
+  {
+    "id": "filter_006",
+    "prompt": "Create a low-pass filter circuit that has fc = 55 kHz and a gain of 20 dB.",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "low",
+      "cutoff_freq": 55000.0,
+      "passband_gain_db": 20.0,
+      "bandwidth": null
+    }
+  },
+  {
+    "id": "filter_007",
+    "prompt": "Specifications for band-pass filter: center frequency = 1.3e+02 kHz, BW = 17 kHz with 20 dB gain. Please provide the netlist.",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "band",
+      "cutoff_freq": 130000.0,
+      "passband_gain_db": 20.0,
+      "bandwidth": 17220.327799823048
+    }
+  },
+  {
+    "id": "filter_008",
+    "prompt": "I'm designing a sensor interface and require a high-pass filter circuit with fc = 48 Hz and passband gain of 20 dB.",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "high",
+      "cutoff_freq": 47.8,
+      "passband_gain_db": 20.0,
+      "bandwidth": null
+    }
+  },
+  {
+    "id": "filter_009",
+    "prompt": "Design a high-pass filter with a cutoff frequency of 5.1e+02 kHz and a gain of 20 dB.",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "high",
+      "cutoff_freq": 509999.99999999994,
+      "passband_gain_db": 20.0,
+      "bandwidth": null
+    }
+  },
+  {
+    "id": "filter_010",
+    "prompt": "How do I make a low-pass filter with 3e+02 Hz cutoff with 6 dB gain? Can you show me the circuit?",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "low",
+      "cutoff_freq": 302.0,
+      "passband_gain_db": 6.0,
+      "bandwidth": null
+    }
+  },
+  {
+    "id": "filter_011",
+    "prompt": "Specifications for low-pass filter: 1.9e+02 kHz cutoff, gain = 10 dB. Please provide the netlist.",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "low",
+      "cutoff_freq": 190000.0,
+      "passband_gain_db": 10.0,
+      "bandwidth": null
+    }
+  },
+  {
+    "id": "filter_012",
+    "prompt": "Specifications for low-pass filter: cutoff frequency = 7.7e+02 Hz and passband gain of 10 dB. Please provide the netlist.",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "low",
+      "cutoff_freq": 767.0,
+      "passband_gain_db": 10.0,
+      "bandwidth": null
+    }
+  },
+  {
+    "id": "filter_013",
+    "prompt": "I need to design a low-pass filter circuit for a data acquisition system. The requirements are 4.1e+02 kHz cutoff, gain = 20 dB.",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "low",
+      "cutoff_freq": 409999.99999999994,
+      "passband_gain_db": 20.0,
+      "bandwidth": null
+    }
+  },
+  {
+    "id": "filter_014",
+    "prompt": "I'm new to circuits. Can you help me design a band-pass filter that has a center frequency of 24 kHz and bandwidth of 4.8 kHz and passband gain of 10 dB?",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "band",
+      "cutoff_freq": 24000.0,
+      "passband_gain_db": 10.0,
+      "bandwidth": 4797.3175323167725
+    }
+  },
+  {
+    "id": "filter_015",
+    "prompt": "I'm new to circuits. Can you help me design a band-pass filter that has center frequency = 2.9e+02 Hz, BW = 1.1e+02 Hz with 10 dB gain?",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "band",
+      "cutoff_freq": 292.0,
+      "passband_gain_db": 10.0,
+      "bandwidth": 109.18555090242972
+    }
+  },
+  {
+    "id": "filter_016",
+    "prompt": "I need to design a band-pass filter circuit for an audio processing system. The requirements are center frequency = 1.4e+02 kHz, BW = 23 kHz with 20 dB gain.",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "band",
+      "cutoff_freq": 140000.0,
+      "passband_gain_db": 20.0,
+      "bandwidth": 22927.510021688697
+    }
+  },
+  {
+    "id": "filter_017",
+    "prompt": "I want to build a band-pass filter that has center frequency = 6e+02 Hz, BW = 1.3e+02 Hz, gain = 6 dB.",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "band",
+      "cutoff_freq": 598.0,
+      "passband_gain_db": 6.0,
+      "bandwidth": 130.45998673695087
+    }
+  },
+  {
+    "id": "filter_018",
+    "prompt": "I want to build a band-pass filter that has a center frequency of 1e+03 Hz and bandwidth of 1.4e+02 Hz with 40 dB gain.",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "band",
+      "cutoff_freq": 999.0,
+      "passband_gain_db": 40.0,
+      "bandwidth": 144.78792876945312
+    }
+  },
+  {
+    "id": "filter_019",
+    "prompt": "I need a high-pass filter with a cutoff frequency of 55 kHz and passband gain of 20 dB.",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "high",
+      "cutoff_freq": 55000.0,
+      "passband_gain_db": 20.0,
+      "bandwidth": null
+    }
+  },
+  {
+    "id": "filter_020",
+    "prompt": "Build a band-pass filter circuit with center frequency = 14 Hz, BW = 1.8 Hz, gain = 10 dB.",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "band",
+      "cutoff_freq": 14.4,
+      "passband_gain_db": 10.0,
+      "bandwidth": 1.7758786761806324
+    }
+  },
+  {
+    "id": "filter_021",
+    "prompt": "What would a low-pass filter look like with cutoff frequency = 2.1e+02 Hz with 10 dB gain?",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "low",
+      "cutoff_freq": 211.0,
+      "passband_gain_db": 10.0,
+      "bandwidth": null
+    }
+  },
+  {
+    "id": "filter_022",
+    "prompt": "Design parameters: high-pass filter with fc = 1.8e+02 Hz and passband gain of 10 dB. Generate netlist.",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "high",
+      "cutoff_freq": 178.0,
+      "passband_gain_db": 10.0,
+      "bandwidth": null
+    }
+  },
+  {
+    "id": "filter_023",
+    "prompt": "For my a communication system project, I need a band-pass filter with the following specs: a center frequency of 70 Hz and bandwidth of 9.1 Hz and passband gain of 6 dB.",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "band",
+      "cutoff_freq": 70.4,
+      "passband_gain_db": 6.0,
+      "bandwidth": 9.144829575506195
+    }
+  },
+  {
+    "id": "filter_024",
+    "prompt": "I'm new to circuits. Can you help me design a band-pass filter that has a center frequency of 47 kHz and bandwidth of 15 kHz, gain = 40 dB?",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "band",
+      "cutoff_freq": 47000.0,
+      "passband_gain_db": 40.0,
+      "bandwidth": 15408.817404477568
+    }
+  },
+  {
+    "id": "filter_025",
+    "prompt": "How do I make a low-pass filter with a cutoff frequency of 8.7 kHz? Can you show me the circuit?",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "low",
+      "cutoff_freq": 8700.0,
+      "passband_gain_db": 0.0,
+      "bandwidth": null
+    }
+  },
+  {
+    "id": "filter_026",
+    "prompt": "How do I make a high-pass filter with cutoff frequency = 3.6 kHz with 40 dB gain? Can you show me the circuit?",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "high",
+      "cutoff_freq": 3600.0,
+      "passband_gain_db": 40.0,
+      "bandwidth": null
+    }
+  },
+  {
+    "id": "filter_027",
+    "prompt": "Specifications for low-pass filter: 2.7 kHz cutoff and a gain of 10 dB. Please provide the netlist.",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "low",
+      "cutoff_freq": 2700.0,
+      "passband_gain_db": 10.0,
+      "bandwidth": null
+    }
+  },
+  {
+    "id": "filter_028",
+    "prompt": "I'm working on a project and need a band-pass filter with a center frequency of 6.3e+02 kHz and bandwidth of 2e+02 kHz.",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "band",
+      "cutoff_freq": 630000.0,
+      "passband_gain_db": 0.0,
+      "bandwidth": 197808.02426136044
+    }
+  },
+  {
+    "id": "filter_029",
+    "prompt": "Design parameters: band-pass filter with 27 Hz center frequency with 11 Hz bandwidth with 20 dB gain. Generate netlist.",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "band",
+      "cutoff_freq": 27.1,
+      "passband_gain_db": 20.0,
+      "bandwidth": 10.939550594374738
+    }
+  },
+  {
+    "id": "filter_030",
+    "prompt": "I'm designing a data acquisition system and require a low-pass filter circuit with fc = 5e+02 Hz.",
+    "circuit_type": "filter",
+    "parameters": {
+      "filter_type": "low",
+      "cutoff_freq": 502.0,
+      "passband_gain_db": 0.0,
+      "bandwidth": null
+    }
+  },
+  {
+    "id": "amp_001",
+    "prompt": "Create a differential amplifier circuit that has gain = 20 dB and lower cutoff 2.9 Hz, upper cutoff 97 kHz.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "differential",
+      "gain_db": 20.0,
+      "f_low": 2.9,
+      "f_high": 97000.0
+    }
+  },
+  {
+    "id": "amp_002",
+    "prompt": "I'm designing an audio processing system and require a instrumentation amplifier circuit with gain = 10 dB and f_H = 1.2 MHz.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "instrumentation",
+      "gain_db": 10.0,
+      "f_low": null,
+      "f_high": 1200000.0
+    }
+  },
+  {
+    "id": "amp_003",
+    "prompt": "Can you help me design a instrumentation amplifier? I need gain = 6 dB.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "instrumentation",
+      "gain_db": 6.0,
+      "f_low": null,
+      "f_high": null
+    }
+  },
+  {
+    "id": "amp_004",
+    "prompt": "I'm new to circuits. Can you help me design a differential amplifier that has a voltage gain of 30 dB?",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "differential",
+      "gain_db": 30.0,
+      "f_low": null,
+      "f_high": null
+    }
+  },
+  {
+    "id": "amp_005",
+    "prompt": "Design parameters: inverting amplifier with gain = 6 dB. Generate netlist.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "inverting",
+      "gain_db": 6.0,
+      "f_low": null,
+      "f_high": null
+    }
+  },
+  {
+    "id": "amp_006",
+    "prompt": "I'm new to circuits. Can you help me design a differential amplifier that has a voltage gain of 40 dB?",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "differential",
+      "gain_db": 40.0,
+      "f_low": null,
+      "f_high": null
+    }
+  },
+  {
+    "id": "amp_007",
+    "prompt": "I'm working on a project and need a non-inverting amplifier with 20 dB voltage gain and upper cutoff frequency of 9e+02 kHz.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "non-inverting",
+      "gain_db": 20.0,
+      "f_low": null,
+      "f_high": 900000.0
+    }
+  },
+  {
+    "id": "amp_008",
+    "prompt": "How do I make a instrumentation amplifier with gain = 6 dB and bandwidth from 49 Hz to 3.9e+02 kHz? Can you show me the circuit?",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "instrumentation",
+      "gain_db": 6.0,
+      "f_low": 48.7,
+      "f_high": 390000.0
+    }
+  },
+  {
+    "id": "amp_009",
+    "prompt": "I want to build a inverting amplifier that has gain = 26 dB and f_L = 95 Hz, f_H = 3.3e+02 kHz.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "inverting",
+      "gain_db": 26.0,
+      "f_low": 95.1,
+      "f_high": 330000.0
+    }
+  },
+  {
+    "id": "amp_010",
+    "prompt": "I'm working on a project and need a non-inverting amplifier with A_v = 2.0 (6 dB) and bandwidth of 5.6 MHz.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "non-inverting",
+      "gain_db": 6.0,
+      "f_low": null,
+      "f_high": 5600000.0
+    }
+  },
+  {
+    "id": "amp_011",
+    "prompt": "I want to build a differential amplifier that has A_v = 199.5 (46 dB) and bandwidth from 5.5 Hz to 4.7 MHz.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "differential",
+      "gain_db": 46.0,
+      "f_low": 5.5,
+      "f_high": 4700000.0
+    }
+  },
+  {
+    "id": "amp_012",
+    "prompt": "I'm working on a project and need a non-inverting amplifier with gain = 10 dB.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "non-inverting",
+      "gain_db": 10.0,
+      "f_low": null,
+      "f_high": null
+    }
+  },
+  {
+    "id": "amp_013",
+    "prompt": "I want to build a instrumentation amplifier that has 26 dB voltage gain and lower cutoff 2.9 Hz, upper cutoff 4.7 kHz.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "instrumentation",
+      "gain_db": 26.0,
+      "f_low": 2.9,
+      "f_high": 4700.0
+    }
+  },
+  {
+    "id": "amp_014",
+    "prompt": "Can you help me design a instrumentation amplifier? I need 10 dB voltage gain and f_H = 20 kHz.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "instrumentation",
+      "gain_db": 10.0,
+      "f_low": null,
+      "f_high": 20000.0
+    }
+  },
+  {
+    "id": "amp_015",
+    "prompt": "I need to design a inverting amplifier circuit for an audio processing system. The requirements are a voltage gain of 6 dB.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "inverting",
+      "gain_db": 6.0,
+      "f_low": null,
+      "f_high": null
+    }
+  },
+  {
+    "id": "amp_016",
+    "prompt": "I need a differential amplifier with 20 dB voltage gain.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "differential",
+      "gain_db": 20.0,
+      "f_low": null,
+      "f_high": null
+    }
+  },
+  {
+    "id": "amp_017",
+    "prompt": "I need to design a non-inverting amplifier circuit for a waveform generator. The requirements are gain = 40 dB and lower cutoff 25 Hz, upper cutoff 24 kHz.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "non-inverting",
+      "gain_db": 40.0,
+      "f_low": 24.7,
+      "f_high": 24000.0
+    }
+  },
+  {
+    "id": "amp_018",
+    "prompt": "Can you help me design a inverting amplifier? I need gain = 6 dB.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "inverting",
+      "gain_db": 6.0,
+      "f_low": null,
+      "f_high": null
+    }
+  },
+  {
+    "id": "amp_019",
+    "prompt": "How do I make a instrumentation amplifier with 6 dB voltage gain? Can you show me the circuit?",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "instrumentation",
+      "gain_db": 6.0,
+      "f_low": null,
+      "f_high": null
+    }
+  },
+  {
+    "id": "amp_020",
+    "prompt": "Design a non-inverting amplifier with a voltage gain of 10 dB and f_L = 4.9 Hz, f_H = 5.1 kHz.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "non-inverting",
+      "gain_db": 10.0,
+      "f_low": 4.9,
+      "f_high": 5100.0
+    }
+  },
+  {
+    "id": "amp_021",
+    "prompt": "For my an active filter stage project, I need a instrumentation amplifier with the following specs: a voltage gain of 10 dB.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "instrumentation",
+      "gain_db": 10.0,
+      "f_low": null,
+      "f_high": null
+    }
+  },
+  {
+    "id": "amp_022",
+    "prompt": "I need a instrumentation amplifier with 30 dB voltage gain.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "instrumentation",
+      "gain_db": 30.0,
+      "f_low": null,
+      "f_high": null
+    }
+  },
+  {
+    "id": "amp_023",
+    "prompt": "Design parameters: non-inverting amplifier with gain = 10 dB and f_L = 3.5 Hz, f_H = 12 kHz. Generate netlist.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "non-inverting",
+      "gain_db": 10.0,
+      "f_low": 3.5,
+      "f_high": 12000.0
+    }
+  },
+  {
+    "id": "amp_024",
+    "prompt": "Specifications for non-inverting amplifier: A_v = 20.0 (26 dB). Please provide the netlist.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "non-inverting",
+      "gain_db": 26.0,
+      "f_low": null,
+      "f_high": null
+    }
+  },
+  {
+    "id": "amp_025",
+    "prompt": "I need a differential amplifier with a voltage gain of 10 dB.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "differential",
+      "gain_db": 10.0,
+      "f_low": null,
+      "f_high": null
+    }
+  },
+  {
+    "id": "amp_026",
+    "prompt": "Specifications for instrumentation amplifier: 60 dB voltage gain. Please provide the netlist.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "instrumentation",
+      "gain_db": 60.0,
+      "f_low": null,
+      "f_high": null
+    }
+  },
+  {
+    "id": "amp_027",
+    "prompt": "I need a inverting amplifier with gain = 30 dB.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "inverting",
+      "gain_db": 30.0,
+      "f_low": null,
+      "f_high": null
+    }
+  },
+  {
+    "id": "amp_028",
+    "prompt": "Design a instrumentation amplifier with a voltage gain of 60 dB.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "instrumentation",
+      "gain_db": 60.0,
+      "f_low": null,
+      "f_high": null
+    }
+  },
+  {
+    "id": "amp_029",
+    "prompt": "What would a inverting amplifier look like with gain = 20 dB?",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "inverting",
+      "gain_db": 20.0,
+      "f_low": null,
+      "f_high": null
+    }
+  },
+  {
+    "id": "amp_030",
+    "prompt": "I need to design a inverting amplifier circuit for a sensor interface. The requirements are 6 dB voltage gain and f_L = 1.1 Hz, f_H = 7.5 kHz.",
+    "circuit_type": "amplifier",
+    "parameters": {
+      "amplifier_type": "inverting",
+      "gain_db": 6.0,
+      "f_low": 1.1,
+      "f_high": 7500.0
+    }
+  },
+  {
+    "id": "osc_001",
+    "prompt": "I need a Hartley oscillator with frequency = 7.2e+02 Hz, amplitude = 2V.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "Hartley",
+      "freq_hz": 725.0,
+      "v_peak": 2.0
+    }
+  },
+  {
+    "id": "osc_002",
+    "prompt": "I need a phase shift oscillator with oscillation frequency of 18 kHz and output amplitude of 5V peak.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "phase shift",
+      "freq_hz": 18000.0,
+      "v_peak": 5.0
+    }
+  },
+  {
+    "id": "osc_003",
+    "prompt": "I'm designing a signal conditioning circuit and require a Colpitts oscillator circuit with f = 8.2e+02 Hz, V_peak = 15V.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "Colpitts",
+      "freq_hz": 816.0,
+      "v_peak": 15.0
+    }
+  },
+  {
+    "id": "osc_004",
+    "prompt": "For my an active filter stage project, I need a Wien bridge oscillator with the following specs: oscillation frequency of 18 kHz and output amplitude of 15V peak.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "Wien bridge",
+      "freq_hz": 18000.0,
+      "v_peak": 15.0
+    }
+  },
+  {
+    "id": "osc_005",
+    "prompt": "Could you create a phase shift oscillator for me? The specifications are: frequency = 46 kHz, amplitude = 10V.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "phase shift",
+      "freq_hz": 46000.0,
+      "v_peak": 10.0
+    }
+  },
+  {
+    "id": "osc_006",
+    "prompt": "I'm new to circuits. Can you help me design a LC oscillator that has f = 5.7e+02 Hz, V_peak = 3V?",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "LC",
+      "freq_hz": 571.0,
+      "v_peak": 3.0
+    }
+  },
+  {
+    "id": "osc_007",
+    "prompt": "Specifications for phase shift oscillator: f = 3.7e+02 Hz, V_peak = 10V. Please provide the netlist.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "phase shift",
+      "freq_hz": 372.0,
+      "v_peak": 10.0
+    }
+  },
+  {
+    "id": "osc_008",
+    "prompt": "I want to build a Colpitts oscillator that has oscillation frequency of 1.2 kHz and output amplitude of 10V peak.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "Colpitts",
+      "freq_hz": 1200.0,
+      "v_peak": 10.0
+    }
+  },
+  {
+    "id": "osc_009",
+    "prompt": "Specifications for phase shift oscillator: frequency = 5.2 kHz, amplitude = 3V. Please provide the netlist.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "phase shift",
+      "freq_hz": 5200.0,
+      "v_peak": 3.0
+    }
+  },
+  {
+    "id": "osc_010",
+    "prompt": "Design a Wien bridge oscillator with frequency = 1.8 kHz, amplitude = 5V.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "Wien bridge",
+      "freq_hz": 1800.0,
+      "v_peak": 5.0
+    }
+  },
+  {
+    "id": "osc_011",
+    "prompt": "I need to design a Wien bridge oscillator circuit for a signal conditioning circuit. The requirements are f = 3.8e+02 Hz, V_peak = 1V.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "Wien bridge",
+      "freq_hz": 385.0,
+      "v_peak": 1.0
+    }
+  },
+  {
+    "id": "osc_012",
+    "prompt": "I'm working on a project and need a phase shift oscillator with 16 kHz frequency with 12V peak output.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "phase shift",
+      "freq_hz": 16000.0,
+      "v_peak": 12.0
+    }
+  },
+  {
+    "id": "osc_013",
+    "prompt": "Could you create a Wien bridge oscillator for me? The specifications are: oscillation frequency of 7.1 kHz and output amplitude of 3V peak.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "Wien bridge",
+      "freq_hz": 7100.0,
+      "v_peak": 3.0
+    }
+  },
+  {
+    "id": "osc_014",
+    "prompt": "For my a power supply circuit project, I need a LC oscillator with the following specs: frequency = 1 kHz, amplitude = 1V.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "LC",
+      "freq_hz": 1000.0,
+      "v_peak": 1.0
+    }
+  },
+  {
+    "id": "osc_015",
+    "prompt": "I need a Colpitts oscillator with f = 1.1 kHz, V_peak = 3V.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "Colpitts",
+      "freq_hz": 1100.0,
+      "v_peak": 3.0
+    }
+  },
+  {
+    "id": "osc_016",
+    "prompt": "I want to build a Hartley oscillator that has f = 55 kHz, V_peak = 12V.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "Hartley",
+      "freq_hz": 55000.0,
+      "v_peak": 12.0
+    }
+  },
+  {
+    "id": "osc_017",
+    "prompt": "Specifications for Hartley oscillator: 2.7 kHz frequency with 2V peak output. Please provide the netlist.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "Hartley",
+      "freq_hz": 2700.0,
+      "v_peak": 2.0
+    }
+  },
+  {
+    "id": "osc_018",
+    "prompt": "Design a Hartley oscillator with 3.6 kHz frequency with 15V peak output.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "Hartley",
+      "freq_hz": 3600.0,
+      "v_peak": 15.0
+    }
+  },
+  {
+    "id": "osc_019",
+    "prompt": "How do I make a Colpitts oscillator with f = 6 kHz, V_peak = 2V? Can you show me the circuit?",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "Colpitts",
+      "freq_hz": 6000.0,
+      "v_peak": 2.0
+    }
+  },
+  {
+    "id": "osc_020",
+    "prompt": "I need to design a Wien bridge oscillator circuit for a power supply circuit. The requirements are 4 kHz frequency with 12V peak output.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "Wien bridge",
+      "freq_hz": 4000.0,
+      "v_peak": 12.0
+    }
+  },
+  {
+    "id": "osc_021",
+    "prompt": "Required: RC oscillator circuit. Specs: oscillation frequency of 12 kHz and output amplitude of 15V peak.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "RC",
+      "freq_hz": 12000.0,
+      "v_peak": 15.0
+    }
+  },
+  {
+    "id": "osc_022",
+    "prompt": "I'm working on a project and need a Wien bridge oscillator with frequency = 10 kHz, amplitude = 3V.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "Wien bridge",
+      "freq_hz": 10000.0,
+      "v_peak": 3.0
+    }
+  },
+  {
+    "id": "osc_023",
+    "prompt": "I'm new to circuits. Can you help me design a Wien bridge oscillator that has frequency = 3.4e+02 Hz, amplitude = 1V?",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "Wien bridge",
+      "freq_hz": 336.0,
+      "v_peak": 1.0
+    }
+  },
+  {
+    "id": "osc_024",
+    "prompt": "I need to design a Colpitts oscillator circuit for a data acquisition system. The requirements are frequency = 4.3 kHz, amplitude = 3V.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "Colpitts",
+      "freq_hz": 4300.0,
+      "v_peak": 3.0
+    }
+  },
+  {
+    "id": "osc_025",
+    "prompt": "I need a RC oscillator with oscillation frequency of 2.5e+02 Hz and output amplitude of 3V peak.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "RC",
+      "freq_hz": 253.0,
+      "v_peak": 3.0
+    }
+  },
+  {
+    "id": "osc_026",
+    "prompt": "Design parameters: LC oscillator with oscillation frequency of 8.7e+02 Hz and output amplitude of 2V peak. Generate netlist.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "LC",
+      "freq_hz": 871.0,
+      "v_peak": 2.0
+    }
+  },
+  {
+    "id": "osc_027",
+    "prompt": "I'm working on a project and need a RC oscillator with frequency = 96 kHz, amplitude = 3V.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "RC",
+      "freq_hz": 96000.0,
+      "v_peak": 3.0
+    }
+  },
+  {
+    "id": "osc_028",
+    "prompt": "I'm designing an analog frontend and require a Hartley oscillator circuit with f = 46 kHz, V_peak = 15V.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "Hartley",
+      "freq_hz": 46000.0,
+      "v_peak": 15.0
+    }
+  },
+  {
+    "id": "osc_029",
+    "prompt": "I'm working on a project and need a Wien bridge oscillator with 4.4 kHz frequency with 10V peak output.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "Wien bridge",
+      "freq_hz": 4400.0,
+      "v_peak": 10.0
+    }
+  },
+  {
+    "id": "osc_030",
+    "prompt": "For my a measurement circuit project, I need a LC oscillator with the following specs: 3.7 kHz frequency with 2V peak output.",
+    "circuit_type": "oscillator",
+    "parameters": {
+      "oscillator_type": "LC",
+      "freq_hz": 3700.0,
+      "v_peak": 2.0
+    }
+  },
+  {
+    "id": "clip_001",
+    "prompt": "Build a negative clipper circuit with 1V clipping threshold.",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "negative",
+      "clip_voltage": 1.0
+    }
+  },
+  {
+    "id": "clip_002",
+    "prompt": "I'm new to circuits. Can you help me design a positive clipper that has clipping level of 12V?",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "positive",
+      "clip_voltage": 12.0
+    }
+  },
+  {
+    "id": "clip_003",
+    "prompt": "How do I make a positive clipper with clip at 0.7V? Can you show me the circuit?",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "positive",
+      "clip_voltage": 0.7
+    }
+  },
+  {
+    "id": "clip_004",
+    "prompt": "Specifications for negative clipper: 2V clipping threshold. Please provide the netlist.",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "negative",
+      "clip_voltage": 2.0
+    }
+  },
+  {
+    "id": "clip_005",
+    "prompt": "Build a positive clipper circuit with clip at 0.7V.",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "positive",
+      "clip_voltage": 0.7
+    }
+  },
+  {
+    "id": "clip_006",
+    "prompt": "Create a positive clipper circuit that has V_clip = 12V.",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "positive",
+      "clip_voltage": 12.0
+    }
+  },
+  {
+    "id": "clip_007",
+    "prompt": "I want to build a dual clipper that has clip at 0.7V.",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "both",
+      "clip_voltage": 0.7
+    }
+  },
+  {
+    "id": "clip_008",
+    "prompt": "I'm designing an audio processing system and require a positive clipper circuit with V_clip = 2V.",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "positive",
+      "clip_voltage": 2.0
+    }
+  },
+  {
+    "id": "clip_009",
+    "prompt": "Design a dual clipper with 0.7V clipping threshold.",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "both",
+      "clip_voltage": 0.7
+    }
+  },
+  {
+    "id": "clip_010",
+    "prompt": "For my a sensor interface project, I need a dual clipper with the following specs: V_clip = 3V.",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "both",
+      "clip_voltage": 3.0
+    }
+  },
+  {
+    "id": "clip_011",
+    "prompt": "I need a negative clipper with clip at 6V.",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "negative",
+      "clip_voltage": 6.0
+    }
+  },
+  {
+    "id": "clip_012",
+    "prompt": "What would a dual clipper look like with clip at 6V?",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "both",
+      "clip_voltage": 6.0
+    }
+  },
+  {
+    "id": "clip_013",
+    "prompt": "How do I make a negative clipper with 2V clipping threshold? Can you show me the circuit?",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "negative",
+      "clip_voltage": 2.0
+    }
+  },
+  {
+    "id": "clip_014",
+    "prompt": "Required: negative clipper circuit. Specs: 9V clipping threshold.",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "negative",
+      "clip_voltage": 9.0
+    }
+  },
+  {
+    "id": "clip_015",
+    "prompt": "I need a negative clipper with clip at 0.7V.",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "negative",
+      "clip_voltage": 0.7
+    }
+  },
+  {
+    "id": "clip_016",
+    "prompt": "I'm working on a project and need a positive clipper with clipping level of 2V.",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "positive",
+      "clip_voltage": 2.0
+    }
+  },
+  {
+    "id": "clip_017",
+    "prompt": "I'm new to circuits. Can you help me design a negative clipper that has 5V clipping threshold?",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "negative",
+      "clip_voltage": 5.0
+    }
+  },
+  {
+    "id": "clip_018",
+    "prompt": "I need to design a negative clipper circuit for an audio processing system. The requirements are 2V clipping threshold.",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "negative",
+      "clip_voltage": 2.0
+    }
+  },
+  {
+    "id": "clip_019",
+    "prompt": "I'm designing a waveform generator and require a positive clipper circuit with V_clip = 12V.",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "positive",
+      "clip_voltage": 12.0
+    }
+  },
+  {
+    "id": "clip_020",
+    "prompt": "I'm designing a sensor interface and require a dual clipper circuit with clip at 6V.",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "both",
+      "clip_voltage": 6.0
+    }
+  },
+  {
+    "id": "clip_021",
+    "prompt": "Design parameters: dual clipper with V_clip = 0.7V. Generate netlist.",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "both",
+      "clip_voltage": 0.7
+    }
+  },
+  {
+    "id": "clip_022",
+    "prompt": "Can you help me design a dual clipper? I need V_clip = 2V.",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "both",
+      "clip_voltage": 2.0
+    }
+  },
+  {
+    "id": "clip_023",
+    "prompt": "What would a dual clipper look like with 9V clipping threshold?",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "both",
+      "clip_voltage": 9.0
+    }
+  },
+  {
+    "id": "clip_024",
+    "prompt": "Design a negative clipper with clip at 6V.",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "negative",
+      "clip_voltage": 6.0
+    }
+  },
+  {
+    "id": "clip_025",
+    "prompt": "I'm working on a project and need a positive clipper with V_clip = 3V.",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "positive",
+      "clip_voltage": 3.0
+    }
+  },
+  {
+    "id": "clip_026",
+    "prompt": "I need to design a dual clipper circuit for a sensor interface. The requirements are clip at 9V.",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "both",
+      "clip_voltage": 9.0
+    }
+  },
+  {
+    "id": "clip_027",
+    "prompt": "I'm new to circuits. Can you help me design a positive clipper that has clipping level of 0.7V?",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "positive",
+      "clip_voltage": 0.7
+    }
+  },
+  {
+    "id": "clip_028",
+    "prompt": "I'm designing an audio processing system and require a positive clipper circuit with V_clip = 5V.",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "positive",
+      "clip_voltage": 5.0
+    }
+  },
+  {
+    "id": "clip_029",
+    "prompt": "For my a measurement circuit project, I need a positive clipper with the following specs: V_clip = 9V.",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "positive",
+      "clip_voltage": 9.0
+    }
+  },
+  {
+    "id": "clip_030",
+    "prompt": "Required: positive clipper circuit. Specs: V_clip = 2V.",
+    "circuit_type": "clipper",
+    "parameters": {
+      "direction": "positive",
+      "clip_voltage": 2.0
+    }
+  },
+  {
+    "id": "clamp_001",
+    "prompt": "I want to build a positive clamper that has V_in = 10V peak, clamp level = 2V.",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "positive",
+      "v_in_peak": 10.0,
+      "clamp_level": 2.0
+    }
+  },
+  {
+    "id": "clamp_002",
+    "prompt": "Required: negative clamper circuit. Specs: V_in = 5V peak, clamp level = 5V.",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "negative",
+      "v_in_peak": 5.0,
+      "clamp_level": 5.0
+    }
+  },
+  {
+    "id": "clamp_003",
+    "prompt": "How do I make a positive clamper with 10V peak input, clamped at 0V? Can you show me the circuit?",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "positive",
+      "v_in_peak": 10.0,
+      "clamp_level": 0.0
+    }
+  },
+  {
+    "id": "clamp_004",
+    "prompt": "I'm new to circuits. Can you help me design a positive clamper that has input signal amplitude of 5V peak and clamping to 2V?",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "positive",
+      "v_in_peak": 5.0,
+      "clamp_level": 2.0
+    }
+  },
+  {
+    "id": "clamp_005",
+    "prompt": "Can you help me design a negative clamper? I need input signal amplitude of 1V peak and clamping to 5V.",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "negative",
+      "v_in_peak": 1.0,
+      "clamp_level": 5.0
+    }
+  },
+  {
+    "id": "clamp_006",
+    "prompt": "Design parameters: negative clamper with input signal amplitude of 1V peak and clamping to 0V. Generate netlist.",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "negative",
+      "v_in_peak": 1.0,
+      "clamp_level": 0.0
+    }
+  },
+  {
+    "id": "clamp_007",
+    "prompt": "I need a positive clamper with V_in = 2V peak, clamp level = 0V.",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "positive",
+      "v_in_peak": 2.0,
+      "clamp_level": 0.0
+    }
+  },
+  {
+    "id": "clamp_008",
+    "prompt": "I'm working on a project and need a positive clamper with input signal amplitude of 1V peak and clamping to 0V.",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "positive",
+      "v_in_peak": 1.0,
+      "clamp_level": 0.0
+    }
+  },
+  {
+    "id": "clamp_009",
+    "prompt": "I want to build a positive clamper that has input signal amplitude of 2V peak and clamping to 5V.",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "positive",
+      "v_in_peak": 2.0,
+      "clamp_level": 5.0
+    }
+  },
+  {
+    "id": "clamp_010",
+    "prompt": "For my a data acquisition system project, I need a negative clamper with the following specs: V_in = 10V peak, clamp level = 2V.",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "negative",
+      "v_in_peak": 10.0,
+      "clamp_level": 2.0
+    }
+  },
+  {
+    "id": "clamp_011",
+    "prompt": "Create a negative clamper circuit that has V_in = 1V peak, clamp level = 5V.",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "negative",
+      "v_in_peak": 1.0,
+      "clamp_level": 5.0
+    }
+  },
+  {
+    "id": "clamp_012",
+    "prompt": "For my a sensor interface project, I need a positive clamper with the following specs: V_in = 2V peak, clamp level = 2V.",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "positive",
+      "v_in_peak": 2.0,
+      "clamp_level": 2.0
+    }
+  },
+  {
+    "id": "clamp_013",
+    "prompt": "What would a negative clamper look like with V_in = 5V peak, clamp level = 5V?",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "negative",
+      "v_in_peak": 5.0,
+      "clamp_level": 5.0
+    }
+  },
+  {
+    "id": "clamp_014",
+    "prompt": "I'm designing a control system and require a negative clamper circuit with input signal amplitude of 1V peak and clamping to 2V.",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "negative",
+      "v_in_peak": 1.0,
+      "clamp_level": 2.0
+    }
+  },
+  {
+    "id": "clamp_015",
+    "prompt": "What would a positive clamper look like with input signal amplitude of 5V peak and clamping to 0V?",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "positive",
+      "v_in_peak": 5.0,
+      "clamp_level": 0.0
+    }
+  },
+  {
+    "id": "clamp_016",
+    "prompt": "For my a control system project, I need a negative clamper with the following specs: V_in = 1V peak, clamp level = 0V.",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "negative",
+      "v_in_peak": 1.0,
+      "clamp_level": 0.0
+    }
+  },
+  {
+    "id": "clamp_017",
+    "prompt": "For my a sensor interface project, I need a negative clamper with the following specs: 5V peak input, clamped at 2V.",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "negative",
+      "v_in_peak": 5.0,
+      "clamp_level": 2.0
+    }
+  },
+  {
+    "id": "clamp_018",
+    "prompt": "Build a positive clamper circuit with input signal amplitude of 5V peak and clamping to 5V.",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "positive",
+      "v_in_peak": 5.0,
+      "clamp_level": 5.0
+    }
+  },
+  {
+    "id": "clamp_019",
+    "prompt": "I need a positive clamper with input signal amplitude of 1V peak and clamping to 5V.",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "positive",
+      "v_in_peak": 1.0,
+      "clamp_level": 5.0
+    }
+  },
+  {
+    "id": "clamp_020",
+    "prompt": "Create a negative clamper circuit that has input signal amplitude of 5V peak and clamping to 0V.",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "negative",
+      "v_in_peak": 5.0,
+      "clamp_level": 0.0
+    }
+  },
+  {
+    "id": "clamp_021",
+    "prompt": "I need a negative clamper with 10V peak input, clamped at 0V.",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "negative",
+      "v_in_peak": 10.0,
+      "clamp_level": 0.0
+    }
+  },
+  {
+    "id": "clamp_022",
+    "prompt": "What would a negative clamper look like with V_in = 2V peak, clamp level = 2V?",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "negative",
+      "v_in_peak": 2.0,
+      "clamp_level": 2.0
+    }
+  },
+  {
+    "id": "clamp_023",
+    "prompt": "Design a positive clamper with 2V peak input, clamped at 5V.",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "positive",
+      "v_in_peak": 2.0,
+      "clamp_level": 5.0
+    }
+  },
+  {
+    "id": "clamp_024",
+    "prompt": "How do I make a positive clamper with V_in = 1V peak, clamp level = 2V? Can you show me the circuit?",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "positive",
+      "v_in_peak": 1.0,
+      "clamp_level": 2.0
+    }
+  },
+  {
+    "id": "clamp_025",
+    "prompt": "I'm designing an instrumentation amplifier and require a positive clamper circuit with 2V peak input, clamped at 2V.",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "positive",
+      "v_in_peak": 2.0,
+      "clamp_level": 2.0
+    }
+  },
+  {
+    "id": "clamp_026",
+    "prompt": "Could you create a positive clamper for me? The specifications are: input signal amplitude of 5V peak and clamping to 0V.",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "positive",
+      "v_in_peak": 5.0,
+      "clamp_level": 0.0
+    }
+  },
+  {
+    "id": "clamp_027",
+    "prompt": "Specifications for negative clamper: input signal amplitude of 1V peak and clamping to 5V. Please provide the netlist.",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "negative",
+      "v_in_peak": 1.0,
+      "clamp_level": 5.0
+    }
+  },
+  {
+    "id": "clamp_028",
+    "prompt": "I'm new to circuits. Can you help me design a positive clamper that has V_in = 2V peak, clamp level = 2V?",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "positive",
+      "v_in_peak": 2.0,
+      "clamp_level": 2.0
+    }
+  },
+  {
+    "id": "clamp_029",
+    "prompt": "Required: positive clamper circuit. Specs: V_in = 2V peak, clamp level = 0V.",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "positive",
+      "v_in_peak": 2.0,
+      "clamp_level": 0.0
+    }
+  },
+  {
+    "id": "clamp_030",
+    "prompt": "Could you create a negative clamper for me? The specifications are: V_in = 10V peak, clamp level = 0V.",
+    "circuit_type": "clamper",
+    "parameters": {
+      "direction": "negative",
+      "v_in_peak": 10.0,
+      "clamp_level": 0.0
+    }
+  }
+]
