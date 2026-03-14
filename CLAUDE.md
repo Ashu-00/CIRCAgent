@@ -216,16 +216,24 @@ If you're new to this codebase, read in this order:
 **Date:** 2026-03-14
 **Config:** 50 prompts, 3 iterations max, success threshold ≥ 0.80
 
-| Circuit Type | Correct | Accuracy | Notes |
+| Circuit Type | v1 (baseline) | v3 (after fixes) | Notes |
 |---|---|---|---|
-| Filter | 9/10 | 90% | RC filter topology works well |
-| Amplifier | 2/10 | 20% | Op-amp netlists compile but output is flat |
-| Oscillator | 0/10 | 0% | Singular matrix / compile errors |
-| Clipper | 0/10 | 0% | Compiles but simulation fails |
-| Clamper | 1/10 | 10% | Mostly compile failures |
-| **Overall** | **12/50** | **24%** | avg reward 0.49 |
+| Filter | 90% | **100%** | RC filter topology works well |
+| Amplifier | 20% | **90%** | Fixed: flat-at-20dB is correct for ideal op-amp |
+| Oscillator | 0% | **90%** | Fixed: .ic on C nodes kick-starts VCVS oscillators |
+| Clipper | 0% | **100%** | Fixed: auto-inject .model DGENERIC D |
+| Clamper | 10% | **10%** | Still failing: model generates wrong topology |
+| **Overall** | **24%** (0.49) | **74%** (0.70) | 50 prompts, threshold ≥ 0.80 |
 
-**Interpretation:** The 3B model handles simple RC circuits well but struggles with complex topologies requiring proper op-amp biasing. A larger model (7B+) or SPICE-specific fine-tuning would improve oscillator/clipper/clamper results.
+**What improved it:**
+1. Few-shot examples in `SYSTEMPROMPT.md` for all 5 circuit types
+2. Auto-inject `.model DGENERIC D` for diode circuits (clippers/clampers)
+3. Oscillator IC injection (`.ic V(node)=0.1`) on capacitor nodes to kick-start VCVS
+4. Fixed evaluator: flat-at-nonzero (ideal amplifier) now correctly counts as success
+5. Topology hints in actor prompts (VCVS op-amp, no Vin for oscillators, diode model)
+
+**Remaining gap:** Clamper (10%) — model generates incorrect diode-capacitor topology.
+Next steps: add more specific clamper examples or try a 7B model.
 
 ---
 
