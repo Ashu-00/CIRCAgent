@@ -152,18 +152,18 @@ def get_simulation_commands(circuit_type: str, params: Dict[str, Any] = None) ->
     params = params or {}
     output_node = params.get('output_node', 'vout')
     
-    # Normalize circuit type
+    # Normalize circuit type — check 'clamper' before 'amp' since 'amp' is a substring of 'clamper'
     ctype = circuit_type.lower()
-    if 'filter' in ctype:
+    if 'clamper' in ctype:
+        ctype = 'clamper'
+    elif 'clipper' in ctype:
+        ctype = 'clipper'
+    elif 'filter' in ctype:
         ctype = 'filter'
     elif 'amplifier' in ctype or 'amp' in ctype:
         ctype = 'amplifier'
     elif 'oscillator' in ctype or 'osc' in ctype:
         ctype = 'oscillator'
-    elif 'clipper' in ctype:
-        ctype = 'clipper'
-    elif 'clamper' in ctype:
-        ctype = 'clamper'
     
     if ctype in ['filter', 'amplifier']:
         # AC analysis for frequency response

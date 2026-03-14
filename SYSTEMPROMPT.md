@@ -134,24 +134,29 @@ Vclip vclip_node 0 -5
 ### Positive Clamper (shifts waveform up)
 ```spice
 * Positive clamper - shifts AC waveform up by Vpeak
+* Topology: C1 vin->vout, diode anode=0 cathode=vout, RL vout->0
 .model DGENERIC D
 Vin vin 0 SIN(0 5 1k)
 * Series coupling capacitor
-C1 vin vmid 10u
-* Diode clamps vmid negative peak to 0V
-D1 0 vmid DGENERIC
-* Load resistor
-RL vmid vout 10k
+C1 vin vout 10u
+* Diode: anode=0, cathode=vout — clamps vout negative peak to ~0V
+D1 0 vout DGENERIC
+* Load resistor MUST go to ground (0), not to a floating node
+RL vout 0 100k
 .end
 ```
 
 ### Negative Clamper (shifts waveform down)
 ```spice
 * Negative clamper - shifts AC waveform down by Vpeak
+* Topology: C1 vin->vout, diode anode=vout cathode=0, RL vout->0
 .model DGENERIC D
 Vin vin 0 SIN(0 5 1k)
-C1 vin vmid 10u
-D1 vmid 0 DGENERIC
-RL vmid vout 10k
+* Series coupling capacitor
+C1 vin vout 10u
+* Diode: anode=vout, cathode=0 — clamps vout positive peak to ~0V
+D1 vout 0 DGENERIC
+* Load resistor MUST go to ground (0), not to a floating node
+RL vout 0 100k
 .end
 ```

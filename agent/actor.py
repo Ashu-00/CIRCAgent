@@ -294,7 +294,15 @@ class NetlistActor:
 
         elif circuit_type == "clamper":
             direction = specs.get("direction", "positive")
-            spec_parts.append(f"{direction} diode clamper with capacitor (use .model DGENERIC D for the diode model)")
+            if direction == "negative":
+                diode_hint = "D1 vout 0 DGENERIC (anode=vout, cathode=gnd)"
+            else:
+                diode_hint = "D1 0 vout DGENERIC (anode=gnd, cathode=vout)"
+            spec_parts.append(
+                f"{direction} diode clamper — use topology: C1 vin vout 10u, "
+                f"{diode_hint}, RL vout 0 100k, .model DGENERIC D "
+                f"(load resistor MUST connect vout to ground, not to a floating node)"
+            )
             if "v_in_peak" in specs:
                 spec_parts.append(f"input {specs['v_in_peak']}V peak SIN source")
             if "clamp_level" in specs:
