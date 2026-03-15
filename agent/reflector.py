@@ -168,6 +168,15 @@ class FailureReflector:
             "Time constant C1*RL >> signal period (use C1=10u, RL=100k for 1kHz input)",
             "Add Vin with SIN source for transient analysis",
         ],
+        "general": [
+            "The primary output node MUST be named 'vout' — the evaluator probes v(vout); using 'out', 'vo', 'vload', etc. causes silent zero output",
+            "All nodes must connect to at least two components — no floating nodes",
+            "Node 0 is the ground reference — connect circuit ground to node 0",
+            "Include an input voltage source (e.g., Vin vin 0 SIN(0 5 1k)) if your circuit needs one",
+            "Component names must start with the correct letter: R=resistor, C=capacitor, D=diode, Q=BJT, M=MOSFET, V=voltage source",
+            "End the netlist with .end",
+            "Use .model statements for any diodes (DGENERIC D) or transistors",
+        ],
     }
 
     def __init__(self):

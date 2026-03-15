@@ -18,6 +18,7 @@ Your goal is to generate precise, functional, and minimal SPICE netlists based o
      - Diodes: D1, D2... (ALWAYS include `.model DGENERIC D` when using diodes)
      - OpAmps: model as ideal VCVS — `E1 vout 0 vplus vminus 1e6`
    - Node naming: use '0' for ground; use descriptive names (vin, vout, vplus, vminus, vcc).
+   - **ALWAYS name the primary output node `vout`** — the simulation system probes `v(vout)` for all circuits. Using any other name (`out`, `vo`, `vload`, `vrect`, etc.) will cause the evaluation to silently fail.
 
 3. **Op-Amp Rule** (CRITICAL):
    - NEVER use Q (BJT) or M (MOSFET) for op-amp circuits unless explicitly asked for transistor-level design.
@@ -40,6 +41,7 @@ Your goal is to generate precise, functional, and minimal SPICE netlists based o
    - Ensure component values are realistic (e.g., don't use 1 Farad capacitors for RF circuits).
    - Every node must connect to at least two elements (no floating nodes).
    - Always end the netlist with `.end`.
+   - The primary output node **must** be named `vout` — never `out`, `vo`, `vload`, or anything else.
 
 ---
 

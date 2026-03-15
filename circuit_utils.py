@@ -249,6 +249,31 @@ def get_input_source(circuit_type: str, params: Dict[str, Any] = None) -> str:
 # Simulation Execution
 # ------------------------------------------------------------------------------
 
+STANDARD_MODELS = [
+    (".model DGENERIC D",   "dgeneric"),   # generic diode
+    (".model QNPN NPN",     "qnpn"),       # generic NPN BJT
+    (".model QPNP PNP",     "qpnp"),       # generic PNP BJT
+    (".model MNMOS NMOS",   "mnmos"),      # generic N-channel MOSFET
+    (".model MPMOS PMOS",   "mpmos"),      # generic P-channel MOSFET
+]
+
+
+def _inject_standard_models(netlist: str) -> str:
+    """Inject standard component model definitions into a netlist if not already present.
+
+    Used for general/unknown circuit types so the LLM doesn't need to write
+    model cards — it just references DGENERIC, QNPN, QPNP, MNMOS, MPMOS by name.
+    Unused model definitions are silently ignored by ngspice.
+    """
+    netlist_lower = netlist.lower()
+    lines_to_add = [
+        line for line, name in STANDARD_MODELS if name not in netlist_lower
+    ]
+    if lines_to_add:
+        return netlist + "\n" + "\n".join(lines_to_add) + "\n"
+    return netlist
+
+
 def _oscillator_ic_lines(netlist: str) -> str:
     """Return .ic directives for capacitor positive nodes to kick-start VCVS oscillators."""
     ic_nodes = set()
@@ -299,6 +324,11 @@ def run_simulation(netlist: str, circuit_type: str, params: Dict[str, Any] = Non
             ic_lines = _oscillator_ic_lines(clean)
             if ic_lines:
                 clean = clean + "\n" + ic_lines
+
+        # For general circuits, inject all standard model definitions so the LLM
+        # doesn't need to write model cards — it just references them by name.
+        if circuit_type.lower() == 'general':
+            clean = _inject_standard_models(clean)
 
         # Check if netlist needs an input source
         netlist_lower = clean.lower()

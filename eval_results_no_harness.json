@@ -1,0 +1,2803 @@
+{
+  "timestamp": "2026-03-14T22:01:06.950945",
+  "mode": "no_harness",
+  "threshold": 0.8,
+  "results": [
+    {
+      "model": "qwen2.5-coder:3b",
+      "mode": "no_harness",
+      "total": 150,
+      "correct": 121,
+      "accuracy": 80.66666666666666,
+      "average_reward": 0.7060000000000001,
+      "by_type": {
+        "filter": {
+          "correct": 24,
+          "total": 30
+        },
+        "amplifier": {
+          "correct": 21,
+          "total": 30
+        },
+        "oscillator": {
+          "correct": 25,
+          "total": 30
+        },
+        "clipper": {
+          "correct": 22,
+          "total": 30
+        },
+        "clamper": {
+          "correct": 29,
+          "total": 30
+        }
+      },
+      "results": [
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=4.80e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=6.00e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist block present but invalid"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=4.53e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=8.63e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.20e+02)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.20e+02)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=8.00e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=4.99e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=7.24e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=6.00e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=6.00e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=6.00e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist block present but invalid"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=9.68e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=6.00e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist block present but invalid"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.20e+02)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist block present but invalid"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=3.00e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.99e+295)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=5.59e+18)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=5.43e-04)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.67e-01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.17e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.00e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.14e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.27e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.00e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.27e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.67e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=4.73e+00)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=8.72e+00)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.96e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.00e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.27e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.57e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.27e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.00e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.73e+00)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.67e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.37e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.14e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.57e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.96e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.27e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.10e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.10e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=4.11e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.09e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=4.11e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.10e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=4.12e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.10e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.10e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.09e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=4.12e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=4.11e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.09e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.10e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=4.12e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=4.11e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.01e+01)"
+        }
+      ]
+    },
+    {
+      "model": "qwen3.5:2b",
+      "mode": "no_harness",
+      "total": 150,
+      "correct": 72,
+      "accuracy": 48.0,
+      "average_reward": 0.47600000000000003,
+      "by_type": {
+        "filter": {
+          "correct": 10,
+          "total": 30
+        },
+        "amplifier": {
+          "correct": 7,
+          "total": 30
+        },
+        "oscillator": {
+          "correct": 10,
+          "total": 30
+        },
+        "clipper": {
+          "correct": 22,
+          "total": 30
+        },
+        "clamper": {
+          "correct": 23,
+          "total": 30
+        }
+      },
+      "results": [
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=6.00e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=6.00e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.40e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=6.62e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=4.80e-01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=5.82e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=9.62e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=6.40e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=6.60e+01)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist block present but invalid"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist block present but invalid"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist block present but invalid"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist block present but invalid"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=7.94e+00)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist block present but invalid"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=7.50e-02)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.84e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=3.49e+01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist block present but invalid"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=7.70e-02)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist block present but invalid"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=5.63e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=3.00e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist block present but invalid"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=5.12e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.94e+10)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=9.89e+00)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.14e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.27e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.14e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.00e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.93e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.67e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.01e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.96e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.14e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.27e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.96e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=9.98e+00)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.34e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.00e-02)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.00e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.00e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=7.72e+00)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.07e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.57e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.96e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.27e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.98e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=9.88e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.10e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.10e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.10e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=4.00e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist block present but invalid"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=4.00e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.10e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.10e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=9.88e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=9.88e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.00e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=4.00e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.05e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=9.88e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=4.12e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.01e+01)"
+        }
+      ]
+    },
+    {
+      "model": "ministral-3:3b",
+      "mode": "no_harness",
+      "total": 150,
+      "correct": 92,
+      "accuracy": 61.33333333333333,
+      "average_reward": 0.5640000000000001,
+      "by_type": {
+        "filter": {
+          "correct": 15,
+          "total": 30
+        },
+        "amplifier": {
+          "correct": 11,
+          "total": 30
+        },
+        "oscillator": {
+          "correct": 15,
+          "total": 30
+        },
+        "clipper": {
+          "correct": 22,
+          "total": 30
+        },
+        "clamper": {
+          "correct": 29,
+          "total": 30
+        }
+      },
+      "results": [
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=5.15e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=5.76e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=5.84e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.04e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.20e+02)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=8.60e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist block present but invalid"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=8.10e-06)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=5.09e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=7.93e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.00e+02)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=4.34e-06)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=5.05e+01)"
+        },
+        {
+          "circuit_type": "filter",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=5.60e+01)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=3.92e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.25e+01)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "amplifier",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.25e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.03e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=3.19e+00)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.01e-04)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=3.19e+01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=3.00e+00)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.55e-01)"
+        },
+        {
+          "circuit_type": "oscillator",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=5.64e+00)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.00e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.14e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.07e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.14e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.00e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=3.00e+00)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but simulation failed"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.67e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.01e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.07e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.27e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=5.64e+00)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.11e+00)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.00e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.17e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.5,
+          "reason": "compiles but flat output"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.67e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.37e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.14e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.82e+00)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.96e+01)"
+        },
+        {
+          "circuit_type": "clipper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.26e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.00e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.10e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.10e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=4.11e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.09e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": false,
+          "reward": 0.05,
+          "reason": "netlist present but does not compile"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.10e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=4.01e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.10e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.10e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=0.00e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.09e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=4.12e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=4.11e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.09e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.54e-04)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=1.01e+01)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.00e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=4.11e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=4.11e+00)"
+        },
+        {
+          "circuit_type": "clamper",
+          "correct": true,
+          "reward": 0.8,
+          "reason": "compiles and simulates (range=2.01e+01)"
+        }
+      ]
+    }
+  ]
+}

@@ -24,6 +24,7 @@ class CircuitPlan:
     potential_issues: List[str] = field(default_factory=list)
     iteration: int = 0
     previous_attempts: List[Dict[str, Any]] = field(default_factory=list)
+    original_prompt: str = ""  # Preserved verbatim for general/unknown circuit types
 
     def to_dict(self) -> Dict[str, Any]:
         """Convert plan to dictionary for serialization"""
@@ -79,6 +80,9 @@ class CircuitPlanner:
             "positive": "Positive clamper with diode and capacitor to shift waveform up",
             "negative": "Negative clamper with diode and capacitor to shift waveform down",
         },
+        "general": {
+            "default": "Use the most appropriate topology for the described circuit",
+        },
     }
 
     # Design guidelines for each circuit type
@@ -110,6 +114,14 @@ class CircuitPlanner:
             "Output DC level shifted by capacitor charging",
             "Time constant RC >> period of input signal",
             "Diode determines clamping direction",
+        ],
+        "general": [
+            "Include all necessary SPICE components with correct syntax",
+            "Connect every node — no floating nodes allowed",
+            "Use node 0 as the ground reference for all circuits",
+            "Include appropriate input voltage/current sources",
+            "End the netlist with .end",
+            "Use standard value suffixes: k=1e3, m=1e-3, u=1e-6, n=1e-9, p=1e-12",
         ],
     }
 
@@ -153,6 +165,7 @@ class CircuitPlanner:
             design_notes=design_notes,
             potential_issues=potential_issues,
             iteration=0,
+            original_prompt=prompt,
         )
 
     def refine(
@@ -216,7 +229,7 @@ class CircuitPlanner:
         elif "band-pass" in prompt_lower or "bandpass" in prompt_lower:
             return "filter"
         
-        return "filter"  # Default
+        return "general"  # Unknown circuit type — pass prompt through as-is
 
     def _extract_specifications(self, prompt: str, circuit_type: str) -> Dict[str, Any]:
         """Extract numerical specifications from prompt"""
@@ -342,6 +355,8 @@ class CircuitPlanner:
             specs.setdefault("v_in_peak", 5)
             specs.setdefault("clamp_level", 0)
             specs.setdefault("direction", "positive")
+        elif circuit_type == "general":
+            specs.setdefault("input_freq", 1000)
 
     def _select_topology(self, circuit_type: str, specs: Dict[str, Any]) -> str:
         """Select appropriate topology based on circuit type and specs"""
@@ -360,7 +375,9 @@ class CircuitPlanner:
         elif circuit_type == "clamper":
             direction = specs.get("direction", "positive")
             return self.TOPOLOGIES["clamper"].get(direction, "Diode clamper")
-        
+        elif circuit_type == "general":
+            return self.TOPOLOGIES["general"]["default"]
+
         return "Standard circuit topology"
 
     def _plan_components(
@@ -453,11 +470,15 @@ class CircuitPlanner:
         elif circuit_type == "oscillator":
             issues.append("Ensure loop gain >= 1 for oscillation startup")
             issues.append("Include amplitude stabilization mechanism")
-        
+
         elif circuit_type == "amplifier":
             if specs.get("gain_db", 0) > 60:
                 issues.append("Very high gain - watch for stability and noise")
-        
+
+        elif circuit_type == "general":
+            issues.append("Ensure all nodes are connected to ground reference (node 0)")
+            issues.append("Include a complete .control block or the simulator will add one")
+
         return issues
 
     def _generate_iteration_notes(

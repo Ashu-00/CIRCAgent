@@ -15,16 +15,16 @@ import sys
 import json
 import argparse
 import time
+import re
+import requests
 from pathlib import Path
 from datetime import datetime
 
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
-from openai import OpenAI
 from circuit_utils import calculate_tiered_reward
 
-OLLAMA_BASE_URL = "http://localhost:11434/v1"
-OLLAMA_API_KEY = "ollama"
+OLLAMA_NATIVE_URL = "http://localhost:11434/api/chat"
 SUCCESS_THRESHOLD = 0.8
 
 
@@ -44,19 +44,26 @@ def load_dataset(filepath: str, limit: int = None) -> list:
     return data
 
 
-def call_llm(client: OpenAI, model: str, system_prompt: str, user_prompt: str) -> str:
-    """Single raw LLM call — no planning, no agent loop."""
+def call_llm(model: str, system_prompt: str, user_prompt: str) -> str:
+    """Single raw LLM call via native Ollama API with think=false."""
     try:
-        resp = client.chat.completions.create(
-            model=model,
-            messages=[
+        payload = {
+            "model": model,
+            "stream": False,
+            "think": False,
+            "messages": [
                 {"role": "system", "content": system_prompt},
                 {"role": "user", "content": user_prompt},
             ],
-            temperature=0.2,
-            max_tokens=1024,
-        )
-        return resp.choices[0].message.content or ""
+            "options": {"temperature": 0.2, "num_predict": 1024},
+        }
+        resp = requests.post(OLLAMA_NATIVE_URL, json=payload, timeout=120)
+        resp.raise_for_status()
+        data = resp.json()
+        content = data.get("message", {}).get("content", "")
+        # Strip any residual thinking tags just in case
+        content = re.sub(r'<think>.*?</think>', '', content, flags=re.DOTALL).strip()
+        return content
     except Exception as e:
         print(f"  [LLM error: {e}]")
         return ""
@@ -64,8 +71,6 @@ def call_llm(client: OpenAI, model: str, system_prompt: str, user_prompt: str) -
 
 def evaluate_model_no_harness(model: str, dataset: list, system_prompt: str) -> dict:
     """Evaluate a model with raw LLM calls, no agent."""
-    client = OpenAI(base_url=OLLAMA_BASE_URL, api_key=OLLAMA_API_KEY)
-
     print(f"\n{'='*60}")
     print(f"NO-HARNESS: {model}")
     print(f"{'='*60}")
@@ -80,7 +85,7 @@ def evaluate_model_no_harness(model: str, dataset: list, system_prompt: str) -> 
 
         print(f"  [{i+1}/{len(dataset)}] {circuit_type}...", end=" ", flush=True)
 
-        response = call_llm(client, model, system_prompt, prompt)
+        response = call_llm(model, system_prompt, prompt)
         reward, reason = calculate_tiered_reward(response, circuit_type, params)
         is_correct = reward >= SUCCESS_THRESHOLD
 
@@ -152,8 +157,24 @@ def main():
     print(f"Dataset: {args.data} ({len(dataset)} prompts)")
     print(f"Models: {models}")
 
+    # Load existing results to skip already-completed models
     all_results = []
+    completed_models = set()
+    output_path = Path(args.output)
+    if output_path.exists():
+        try:
+            existing = json.loads(output_path.read_text())
+            all_results = existing.get("results", [])
+            completed_models = {r["model"] for r in all_results}
+            if completed_models:
+                print(f"[Resuming] Already done: {', '.join(sorted(completed_models))}")
+        except Exception:
+            pass
+
     for model in models:
+        if model in completed_models:
+            print(f"\n[SKIP] {model} already evaluated — not re-running")
+            continue
         result = evaluate_model_no_harness(model, dataset, system_prompt)
         all_results.append(result)
         # Save after each model in case of interruption

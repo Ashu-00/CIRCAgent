@@ -308,6 +308,18 @@ class NetlistActor:
             if "clamp_level" in specs:
                 spec_parts.append(f"clamp to {specs['clamp_level']}V")
 
+        # For unknown/general circuit types, pass the original prompt directly
+        # rather than trying to reconstruct it from parsed specs
+        if circuit_type == "general":
+            original = plan.original_prompt or " ".join(spec_parts) or circuit_type
+            return (
+                f"{original}\n\n"
+                "Output a complete, functional SPICE netlist in a ```spice code block. "
+                "Name the primary output node 'vout'. "
+                "Connect all nodes to ground (node 0). "
+                "End with .end."
+            )
+
         spec_str = " with ".join(spec_parts) if spec_parts else circuit_type
 
         return f"Design a {spec_str}."
@@ -379,51 +391,91 @@ class NetlistActor:
         
         return "Review your circuit design and ensure all components are properly connected."
 
+    def _is_ollama(self) -> bool:
+        """Return True if we're talking to a local Ollama instance."""
+        return bool(self.base_url and ("11434" in self.base_url or "ollama" in self.base_url.lower()))
+
+    def _call_llm_ollama_native(self, system_prompt: str, user_prompt: str) -> str:
+        """Call Ollama via its native /api/chat endpoint with think=false.
+
+        The OpenAI-compat endpoint ignores think=false for some models (e.g. qwen3.5)
+        and routes all output to the 'reasoning' field, leaving content empty.
+        The native endpoint handles this correctly.
+        """
+        import re
+        import requests
+
+        # Derive native API base from the OpenAI-compat base_url
+        # e.g. http://localhost:11434/v1  →  http://localhost:11434
+        native_base = self.base_url.rstrip("/")
+        if native_base.endswith("/v1"):
+            native_base = native_base[:-3]
+        url = f"{native_base}/api/chat"
+
+        payload = {
+            "model": self.model,
+            "stream": False,
+            "think": False,
+            "messages": [
+                {"role": "system", "content": system_prompt},
+                {"role": "user", "content": user_prompt},
+            ],
+            "options": {
+                "temperature": self.temperature,
+                "num_predict": self.max_tokens,
+            },
+        }
+        resp = requests.post(url, json=payload, timeout=180)
+        resp.raise_for_status()
+        content = resp.json().get("message", {}).get("content", "")
+        return re.sub(r'<think>.*?</think>', '', content, flags=re.DOTALL).strip()
+
     def _call_llm(self, system_prompt: str, user_prompt: str) -> str:
         """Call the LLM API for netlist generation with retry logic"""
         import time
-        
+        import re
+
         max_retries = 5
         base_delay = 10  # seconds
-        
+
         for attempt in range(max_retries):
             try:
-                # Check if model supports system prompts
-                # Some models like gemma don't support system messages
+                # Use native Ollama API when running locally — avoids think=false
+                # being silently ignored by the OpenAI-compat endpoint.
+                if self._is_ollama():
+                    return self._call_llm_ollama_native(system_prompt, user_prompt)
+
+                # OpenRouter / cloud path
                 supports_system = "gemma" not in self.model.lower()
-                
                 if supports_system:
                     messages = [
                         {"role": "system", "content": system_prompt},
                         {"role": "user", "content": user_prompt},
                     ]
                 else:
-                    # Combine system and user prompt for models without system support
                     messages = [
                         {"role": "user", "content": f"{system_prompt}\n\n{user_prompt}"},
                     ]
-                
+
                 completion = self.client.chat.completions.create(
                     model=self.model,
                     messages=messages,
                     temperature=self.temperature,
                     max_tokens=self.max_tokens,
                 )
-                return completion.choices[0].message.content
+                content = completion.choices[0].message.content or ""
+                return re.sub(r'<think>.*?</think>', '', content, flags=re.DOTALL).strip()
             except Exception as e:
                 error_str = str(e)
-                # Check if rate limit error
                 if "429" in error_str or "rate limit" in error_str.lower():
                     if attempt < max_retries - 1:
-                        # Exponential backoff
                         delay = base_delay * (2 ** attempt)
                         print(f"  Rate limited. Retrying in {delay}s (attempt {attempt+1}/{max_retries})...")
                         time.sleep(delay)
                         continue
-                # Non-retryable error or last attempt
                 print(f"LLM API error: {e}")
                 return ""
-        
+
         return ""
 
     def extract_netlist(self, response: str) -> str:
